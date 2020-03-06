@@ -6,7 +6,9 @@ time.
 
 Before every minor and major release:
 
-* Update version in `Cargo.toml`. See also [vertioning rule](https://github.com/chaintope/tapyrus-core/blob/master/doc/tapyrus/versioning_rule.md).
+* Update version in 
+   * `Cargo.toml`
+   * `snap/snapcraft.yaml`
 * Write release notes (see below)
 * Update Testnet environment. 
      * We should create bland new testnet if the release doesn't have compatibility and keep old testnet for a while.
