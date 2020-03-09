@@ -1,8 +1,8 @@
 Release Process
 ===============
 
-See also [Tapyrus Core Release Process](https://github.com/chaintope/tapyrus-core/blob/master/doc/release-process.md). In general, Tapyrus Signer and Tapyrus Core will be released at the same 
-time.
+Usually, Tapyrus Signer and Tapyrus Core will be released at the same
+time. See also [Tapyrus Core Release Process](https://github.com/chaintope/tapyrus-core/blob/master/doc/release-process.md).
 
 Before every minor and major release:
 
@@ -25,8 +25,9 @@ Generate list of authors:
 
 Create release note in `doc/release-notes/`.
 
-Put the summary of the release note on github release like [this](https://github.com/chaintope/tapyrus-signer/releases/tag/v0.3.0)
-Release tag is going to create when the github release note published.
+Put the summary of the release note on GitHub release like [this](https://github.com/chaintope/tapyrus-signer/releases/tag/v0.3.0)
+
+Release tags are automatically created when GitHub release notes are published.
 
 ## How to build release binary
 
@@ -37,7 +38,7 @@ tapyrus-signer-v0.3.0-osx64.tar.gz
 tapyrus-signer-v0.3.0-x86_64-px-linux-gnu.tar.gz
 ```
 
-This process assumes on Amazon Linux 2 environment. However it might work on any other Linux environment.
+This process assumes on Amazon Linux 2 environment however it might work on any other Linux environment.
 
 ### Build step for Linux
 
